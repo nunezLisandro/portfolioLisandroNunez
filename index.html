@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Lisandro Núñez Angelini</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Lisandro Núñez Angelini</h1>
+    <h2>Estudiante de Programación</h2>
+  </header>
+  <section class="presentacion intro">
+    <img src="fotos/fotoLisandroNunez.jpg" alt="Foto de Lisandro Núñez" class="perfil" />
+    <div class="descripcion">
+      <p>
+        Soy <strong>Lisandro</strong>, estudiante de la Tecnicatura en Programación en la <strong>UTN de Mendoza</strong>.
+        Apasionado por el desarrollo web y la música, busco combinar la lógica del código con la creatividad artística.
+        Actualmente estoy aprendiendo <strong>HTML, CSS, JavaScript, Java, Python, MySQL y Node.js</strong> para crear sitios modernos, limpios y funcionales.
+      </p>
+    </div>
+  </section>
+  <section class="habilidades">
+    <h2>Mis habilidades</h2>
+    <div class="skills">
+      <div class="skill-item">
+        <img src="fotos/html5Logo.png" alt="HTML" />
+        <span>HTML</span>
+      </div>
+      <div class="skill-item">
+        <img src="fotos/cssLogo.png" alt="CSS" />
+        <span>CSS</span>
+      </div>
+      <div class="skill-item">
+        <img src="fotos/jsLogo.png" alt="JavaScript" />
+        <span>JavaScript</span>
+      </div>
+      <div class="skill-item">
+        <img src="fotos/javaLogo.png" alt="Java" />
+        <span>Java</span>
+      </div>
+      <div class="skill-item">
+        <img src="fotos/pythonLogo.png" alt="Python" />
+        <span>Python</span>
+      </div>
+      <div class="skill-item">
+        <img src="fotos/mySqlLogo.png" alt="MySQL" />
+        <span>MySQL</span>
+      </div>
+      <div class="skill-item">
+        <img src="fotos/nodeJsLogo.png" alt="Node.js" />
+        <span>Node.js</span>
+      </div>
+    </div>
+  </section>
+  <section id="proyectos" class="proyectos">
+    <h2>Mis proyectos</h2>
+    <button id="btnProyectos">Ver proyectos</button>
+  </section>
+  <section class="contacto">
+  <h2>Contacto</h2>
+  <form id="formContacto" method="POST">
+    <input type="hidden" name="_next" value="">
+    <input type="hidden" name="_subject" value="Nuevo mensaje desde tu portfolio">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="email" name="email" placeholder="Tu correo electrónico" required>
+    <input type="text" name="asunto" placeholder="Asunto" required>
+    <textarea name="mensaje" placeholder="Tu mensaje" rows="5" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+
+  <footer>
+    <div class="social">
+      <a href="https://github.com/nunezLisandro" target="_blank">
+        <img src="fotos/githubLogo.png" alt="GitHub" />
+      </a>
+      <a href="https://www.linkedin.com" target="_blank">
+        <img src="fotos/linkedinLogo.png" alt="LinkedIn" />
+      </a>
+    </div>
+    <p>2025 © Lisandro Núñez Angelini</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
